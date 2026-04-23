@@ -15,6 +15,9 @@ const config = defineConfig({
     tanstackStart(),
     viteReact(),
   ],
+  define: {
+    global: 'globalThis',
+  },
 })
 
 export default config
